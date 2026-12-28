@@ -1,0 +1,18 @@
+{
+    "geode": "6.2.0",
+    "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+    "id": "yourname.auto-decorator",
+    "name": "Auto Decorator",
+    "version": "v1.0.0",
+    "developer": "yourname",
+    "description": "Decorate selected blocks in one click: fill, outlines and glow.",
+    "settings": {
+        "fill": { "type": "bool", "name": "Add fill", "default": true },
+        "outline": { "type": "bool", "name": "Add outlines", "default": true },
+        "glow": { "type": "bool", "name": "Add glow", "default": true },
+        "fill-color": { "type": "int", "name": "Fill color channel", "description": "1010 is black.", "default": 1010, "min": 1, "max": 1101 },
+        "outline-color": { "type": "int", "name": "Outline color channel", "description": "1011 is white.", "default": 1011, "min": 1, "max": 1101 },
+        "glow-color": { "type": "int", "name": "Glow color channel", "description": "1007 is light background.", "default": 1007, "min": 1, "max": 1101 },
+        "deco-layer": { "type": "int", "name": "Editor layer for deco", "default": 10, "min": 1, "max": 999 }
+    }
+}
